@@ -10,7 +10,7 @@
     "sourceMap": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "rootDir": ".",
     "outDir": "./dist",
     "noEmit": true
